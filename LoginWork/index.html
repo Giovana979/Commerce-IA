@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMMERCE IA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header class="hotbar">
+        <div class="logo">COMMERCE IA</div>
+    </header>
+
+    <div class="chat-container" id="chat-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="icon-container" id="menu-toggle-btn">
+                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12H21" stroke="#ECECF1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 6H21" stroke="#ECECF1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 18H21" stroke="#ECECF1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="icon-container">
+                    <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor"><path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 21L16.65 16.65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+            </div>
+
+            <div class="new-chat-button">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor"><path d="M12 20h9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Nova conversa</span>
+            </div>
+
+            <div class="sidebar-content">
+                 <div class="history-section">
+    <p class="section-title">Today</p>
+    <ul>
+        <li data-chat-id="chat1"><span>Performance Web</span><div class="history-item-options"><i class="bi bi-three-dots-vertical"></i></div></li>
+        <li data-chat-id="chat2"><span>Design de Blog</span><div class="history-item-options"><i class="bi bi-three-dots-vertical"></i></div></li>
+        <li data-chat-id="chat3"><span>SEO Tips</span><div class="history-item-options"><i class="bi bi-three-dots-vertical"></i></div></li>
+    </ul>
+</div><div class="history-section"><p class="section-title">Yesterday</p><ul><li data-chat-id="chat3"><span>Cover Letter Crafting</span><div class="history-item-options"><i class="bi bi-three-dots-vertical"></i></div></li><li data-chat-id="chat4"><span>Brainstorming Blog Po...</span><div class="history-item-options"><i class="bi bi-three-dots-vertical"></i></div></li><li data-chat-id="chat5"><span>Creative Writing Prom...</span><div class="history-item-options"><i class="bi bi-three-dots-vertical"></i></div></li></ul></div><div class="history-section"><p class="section-title">Previous 7 Days</p><ul><li data-chat-id="chat6"><span>Building Your Personal...</span><div class="history-item-options"><i class="bi bi-three-dots-vertical"></i></div></li><li data-chat-id="chat7"><span>Ideating Marketing Ca...</span><div class="history-item-options"><i class="bi bi-three-dots-vertical"></i></div></li><li data-chat-id="chat8"><span>Designing a Compellin...</span><div class="history-item-options"><i class="bi bi-three-dots-vertical"></i></div></li><li data-chat-id="chat9"><span>Refining Your Busines...</span><div class="history-item-options"><i class="bi bi-three-dots-vertical"></i></div></li></ul></div>
+            </div>
+
+            <div class="sidebar-login-section">
+                <span>Login</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor"><path d="M12 5V19" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12H19" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="avatar user-avatar-small">S</div><span class="user-name">Seu Nome</span><div class="user-options" id="profile-options-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots" viewBox="0 0 16 16"><path d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></svg></div><div id="profile-menu" class="profile-menu"><ul><li><svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" d="M0 0h24v24H0z"/><path d="M13 3c-4.97 0-9 4.03-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42C8.27 19.99 10.51 21 13 21c4.97 0 9-4.03 9-9s-4.03-9-9-9zm-1 5v5l4.25 2.52.77-1.28-3.52-2.09V8H12z"/></svg> <span>Atividade</span></li><li><svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" d="M0 0h24v24H0z"/><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm0-2V4a8 8 0 1 0 0 16z"/></svg> <span>Tema</span> <span class="arrow">></span></li><li><svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" d="M0 0h24v24H0z"/><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 12H5.17L4 15.17V4h15v10zM7 9h10v2H7V9zm6-4h-2v2h2V5z"/></svg> <span>Enviar feedback</span></li><li><svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" d="M0 0h24v24H0z"/><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-1-15a1 1 0 0 1 1-1h.01a1 1 0 0 1 1 1v.01a1 1 0 0 1-1 1h-.01a1 1 0 0 1-1-1V7zm1 3c1.657 0 3 1.343 3 3s-1.343 3-3 3-3-1.343-3-3 1.343-3 3-3z"/></svg> <span>Ajuda</span> <span class="arrow">></span></li></ul></div>
+            </div>
+        </aside>
+
+        <button id="open-menu-btn" class="open-menu-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12H21" stroke="#ECECF1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 6H21" stroke="#ECECF1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 18H21" stroke="#ECECF1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><main class="chat-area">
+    <div class="chat-messages" data-chat-id="chat1"></div>
+    <div class="chat-messages" data-chat-id="chat2"></div>
+    <div class="chat-messages" data-chat-id="chat3"></div>
+    <div class="input-area">
+    <div class="input-wrapper">
+        <input type="text" id="message-input" placeholder="Message ChatGPT...">
+        <button class="send-btn" id="send-button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z"/>
+            </svg>
+        </button>
+    </div>
+</div></main>
+    </div>
+
+    <div id="history-options-menu" class="history-options-menu">
+        <ul>
+            <li><i class='bx bx-share-alt menu-icon'></i> <span>Compartilhar</span></li>
+            <li><i class='bx bxs-pin menu-icon'></i> <span>Fixar</span></li>
+            <li><i class='bx bxs-edit-alt menu-icon'></i> <span>Renomear</span></li>
+            <li class="delete-option"><i class='bx bx-trash menu-icon'></i> <span>Excluir</span></li>
+        </ul>
+    </div>
+
+    <div id="theme-menu" class="theme-menu">
+        <ul>
+            <li id="theme-light"><i class='bx bx-sun menu-icon'></i> <span>Tema Claro</span></li>
+            <li id="theme-dark"><i class='bx bx-moon menu-icon'></i> <span>Tema Escuro</span></li>
+        </ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

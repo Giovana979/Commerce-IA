@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Animado</title>
+    <link rel="stylesheet" href="login-style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="back-button" onclick="window.location.href='index.html'">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M19 12H5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12 19L5 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Voltar</span>
+    </div>
+    <div class="login-container">
+        <div class="art-panel" id="art-panel">
+            <div class="character-container">
+                <div class="character char-orange"></div>
+                <div class="character char-purple"><div class="eyes"></div></div>
+                <div class="character char-black"><div class="eyes"></div><div class="hand"></div></div>
+                <div class="character char-yellow"><div class="eyes"></div><div class="hand"></div></div>
+            </div>
+        </div>
+        <div class="form-panel">
+            <div class="form-content">
+                <div class="logo-placeholder">+</div>
+                <h2>Bem-vindo(a) de volta!</h2>
+                <p class="subtitle">Por favor, insira seus dados</p>
+                <form>
+                    <div class="input-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="anna@gmail.com"></div>
+                    <div class="input-group">
+                        <label for="password">Senha</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="password" name="password" placeholder="••••••••••">
+                            <svg id="togglePassword" class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                        </div>
+                    </div>
+                    <div class="form-options"><div class="remember-me"><input type="checkbox" id="remember" name="remember"><label for="remember">Lembrar por 30 dias</label></div><a href="#" class="forgot-password">Esqueceu a senha?</a></div>
+                    <button type="submit" class="btn btn-login">Entrar</button>
+                    <!-- Google login removed as requested -->
+                </form>
+                <p class="signup-link">Não tem uma conta? <a href="#">Cadastre-se</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="login-script.js"></script>
+</body>
+</html>
